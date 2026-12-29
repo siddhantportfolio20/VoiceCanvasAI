@@ -1,0 +1,6 @@
+{
+  "name": "VoiceCanvas AI",
+  "description": "Free-first JavaScript studio for Text to Speech, Speech to Text, and offline Text to Visuals with customizable SVG templates.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
