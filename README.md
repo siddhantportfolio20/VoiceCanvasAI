@@ -79,11 +79,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). If npm reports a peer-dependency conflict for the versions in the project manifest, install with:
-
-```bash
-npm install --legacy-peer-deps
-```
+Open [http://localhost:3000](http://localhost:3000).
 
 Optional: copy `.env.example` to `.env` and add a Gemini key if you want its text or speech features. Restart the server after changing environment variables.
 
@@ -102,7 +98,7 @@ npm start
 4. `render.yaml` asks Render to configure `GEMINI_API_KEY` as a secret. Set it in Render's environment settings if you want Gemini summaries, WAV speech, and audio transcription. Leave it unset if you only need browser speech and SVG templates.
 5. Wait for the deployment health check at `/api/status` to pass, then open the Render URL.
 
-The Render service uses Node.js 22, runs `npm ci --legacy-peer-deps && npm run build`, and starts with `npm start`. Render supplies the `PORT` variable; the Express server listens on it.
+The Render service uses Node.js 22, runs `npm ci && npm run build`, and starts with `npm start`. Render supplies the `PORT` variable; the Express server listens on it.
 
 ## API Endpoints
 
